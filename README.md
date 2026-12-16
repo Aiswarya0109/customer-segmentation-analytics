@@ -1,2 +1,7 @@
-# customer-segmentation-analytics
-Customer segmentation using RFM, clustering, SQL, Python, Power BI and Tableau
+# Customer Segmentation Analytics
+
+Grouping online retail customers by buying behaviour (RFM + clustering) and turning the groups into business actions.
+
+**Tools:** SQL · Python (pandas, NumPy, scikit-learn) · Statistics · Excel · Power BI · Tableau
+
+🚧 Work in progress. See the Issues tab for the 10-day roadmap.
