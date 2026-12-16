@@ -4,4 +4,4 @@ Grouping online retail customers by buying behaviour (RFM + clustering) and turn
 
 **Tools:** SQL · Python (pandas, NumPy, scikit-learn) · Statistics · Excel · Power BI · Tableau
 
-🚧 Work in progress. See the Issues tab for the 10-day roadmap.
+🚧 Work in progress. See the Issues tab for the project roadmap.
