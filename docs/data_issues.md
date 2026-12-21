@@ -18,3 +18,19 @@
 - UK = 84.9% of revenue → heavy dependence on one market
 - Ireland (EIRE) = 2nd by revenue with only 5 customers → likely wholesale buyers
 - Figures above are before cleaning
+
+## Python EDA findings (Task 2)
+- Cancelled bulk orders (80,995 and 74,215 units) were reversed within minutes → remove the original order as well as the cancellation
+- Non-product codes found: POST, DOT, C2, M, D, S, BANK CHARGES, AMAZONFEE, ADJUST, CRUK, TEST001, gift vouchers → exclude by name (DCGS… and PADS are real products, keep them)
+- customer_id stored as decimal because of missing values → convert to integer after cleaning
+- Revenue peaks in November; Dec 2011 is a partial month
+- Spend is right-skewed (median £899, mean £3,019) → log-transform before clustering
+- Top 20% of customers = 77% of revenue
+
+## Python EDA findings (Task 2)
+- Cancelled bulk orders (80,995 and 74,215 units) were reversed within minutes → remove the original order as well as the cancellation
+- Non-product codes found: POST, DOT, C2, M, D, S, BANK CHARGES, AMAZONFEE, ADJUST, CRUK, TEST001, gift vouchers → exclude by name (DCGS… and PADS are real products, keep them)
+- customer_id stored as decimal because of missing values → convert to integer after cleaning
+- Revenue peaks in November; Dec 2011 is a partial month
+- Spend is right-skewed (median £899, mean £3,019) → log-transform before clustering
+- Top 20% of customers = 77% of revenue
