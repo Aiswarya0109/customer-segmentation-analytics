@@ -49,3 +49,10 @@
 **Result:** 769,987 rows (72.1%) · 5,835 customers · £16.5M revenue
 
 **Assumptions:** identical rows treated as system double-entries; unmatched cancellations (62%) are partial or pre-Dec 2009 orders.
+
+## RFM findings (Task 4)
+- Frequency scored with business rules (1, 2, 3–4, 5–9, 10+) instead of NTILE, because NTILE split identical customers into different scores
+- 1,609 customers (28%) ordered only once
+- Champions: 24% of customers → 69.7% of revenue
+- At Risk: 700 previously regular customers, inactive ~1 year, 8.2% of revenue → win-back opportunity
+- Lost + Hibernating: 28% of customers → 4.4% of revenue
