@@ -34,3 +34,18 @@
 - Revenue peaks in November; Dec 2011 is a partial month
 - Spend is right-skewed (median £899, mean £3,019) → log-transform before clustering
 - Top 20% of customers = 77% of revenue
+
+## Cleaning log (Task 3)
+| Rule | Rows removed | Rows left |
+|---|---|---|
+| 1. Missing customer ID | 243,007 | 824,364 |
+| 2. Exact duplicate rows | 26,479 | 797,885 |
+| 3. Adjustment invoices (A) | 0 | 797,885 |
+| 4. Non-product codes | 3,641 | 794,244 |
+| 5a. Original orders later cancelled | 6,609 | 787,635 |
+| 5b. Cancellation rows | 17,587 | 770,048 |
+| 6. Zero/negative quantity or price | 61 | 769,987 |
+
+**Result:** 769,987 rows (72.1%) · 5,835 customers · £16.5M revenue
+
+**Assumptions:** identical rows treated as system double-entries; unmatched cancellations (62%) are partial or pre-Dec 2009 orders.
