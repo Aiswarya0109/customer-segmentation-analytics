@@ -225,3 +225,4 @@ __marimo__/
 # Raw data (too large for GitHub)
 data/*
 !data/README.md
+.DS_Store
